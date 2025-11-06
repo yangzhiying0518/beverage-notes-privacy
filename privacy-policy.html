@@ -1,0 +1,548 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>饮品灵感笔记 - 隐私政策</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+      line-height: 1.6;
+      color: #333;
+      background: #f5f5f5;
+      padding: 20px;
+    }
+
+    .container {
+      max-width: 800px;
+      margin: 0 auto;
+      background: #fff;
+      padding: 40px;
+      border-radius: 8px;
+      box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+    }
+
+    .header {
+      text-align: center;
+      margin-bottom: 40px;
+      padding-bottom: 20px;
+      border-bottom: 2px solid #f0f0f0;
+    }
+
+    .page-title {
+      font-size: 32px;
+      font-weight: 600;
+      color: #1a1a1a;
+      margin-bottom: 10px;
+    }
+
+    .update-time {
+      font-size: 14px;
+      color: #999;
+    }
+
+    .intro {
+      font-size: 15px;
+      color: #666;
+      line-height: 1.8;
+      margin-bottom: 30px;
+      padding: 15px;
+      background: #f9f9f9;
+      border-left: 4px solid #4CAF50;
+    }
+
+    .section {
+      margin-bottom: 35px;
+    }
+
+    .section-title {
+      font-size: 22px;
+      font-weight: 600;
+      color: #1a1a1a;
+      margin-bottom: 15px;
+    }
+
+    .section-subtitle {
+      font-size: 18px;
+      font-weight: 500;
+      color: #333;
+      margin: 20px 0 10px;
+    }
+
+    .section-content {
+      font-size: 15px;
+      color: #555;
+      line-height: 1.8;
+      margin-bottom: 15px;
+    }
+
+    .list-item {
+      display: flex;
+      margin: 10px 0;
+      padding-left: 10px;
+    }
+
+    .bullet {
+      color: #4CAF50;
+      margin-right: 10px;
+      font-weight: 600;
+    }
+
+    .item-text {
+      flex: 1;
+      font-size: 15px;
+      color: #555;
+      line-height: 1.6;
+    }
+
+    .hint {
+      display: block;
+      margin: 15px 0;
+      padding: 12px 15px;
+      background: #e8f5e9;
+      color: #2e7d32;
+      border-radius: 6px;
+      font-size: 14px;
+    }
+
+    .important {
+      display: block;
+      margin: 15px 0;
+      padding: 12px 15px;
+      background: #fff3e0;
+      color: #e65100;
+      border-radius: 6px;
+      font-size: 14px;
+      font-weight: 500;
+    }
+
+    .use-case, .share-case {
+      margin: 20px 0;
+      padding: 15px;
+      background: #fafafa;
+      border-radius: 6px;
+    }
+
+    .use-case-title, .share-title {
+      font-size: 16px;
+      font-weight: 500;
+      color: #333;
+      margin-bottom: 10px;
+    }
+
+    .share-desc, .share-note {
+      font-size: 14px;
+      color: #666;
+      margin: 10px 0;
+      line-height: 1.6;
+    }
+
+    .right-item {
+      display: flex;
+      align-items: flex-start;
+      margin: 20px 0;
+      padding: 15px;
+      background: #f9f9f9;
+      border-radius: 6px;
+    }
+
+    .right-icon {
+      font-size: 24px;
+      margin-right: 15px;
+    }
+
+    .right-content {
+      flex: 1;
+    }
+
+    .right-title {
+      display: block;
+      font-size: 16px;
+      font-weight: 500;
+      color: #333;
+      margin-bottom: 5px;
+    }
+
+    .right-desc {
+      font-size: 14px;
+      color: #666;
+      line-height: 1.6;
+    }
+
+    .contact-item {
+      display: flex;
+      margin: 10px 0;
+      font-size: 15px;
+    }
+
+    .contact-label {
+      font-weight: 500;
+      color: #333;
+      min-width: 80px;
+    }
+
+    .contact-value {
+      color: #555;
+    }
+
+    .footer {
+      margin-top: 40px;
+      padding-top: 20px;
+      border-top: 2px solid #f0f0f0;
+      text-align: center;
+    }
+
+    .footer-text {
+      display: block;
+      font-size: 14px;
+      color: #999;
+      margin: 10px 0;
+    }
+
+    @media (max-width: 768px) {
+      body {
+        padding: 10px;
+      }
+
+      .container {
+        padding: 20px;
+      }
+
+      .page-title {
+        font-size: 24px;
+      }
+
+      .section-title {
+        font-size: 18px;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <!-- 头部 -->
+    <div class="header">
+      <h1 class="page-title">隐私政策</h1>
+      <p class="update-time">最后更新：2025年11月6日</p>
+    </div>
+
+    <!-- 引言 -->
+    <div class="intro">
+      本隐私政策旨在帮助您了解我们如何收集、使用、存储和保护您的个人信息。我们重视您的隐私，并承诺遵守《中华人民共和国个人信息保护法》等相关法律法规。请您在使用"饮品灵感笔记"前仔细阅读本政策。
+    </div>
+
+    <!-- 1. 信息收集 -->
+    <div class="section">
+      <h2 class="section-title">1. 我们如何收集信息</h2>
+
+      <h3 class="section-subtitle">1.1 匿名使用信息</h3>
+      <p class="section-content">当您以匿名方式使用本小程序时,我们仅收集：</p>
+      <div class="list-item">
+        <span class="bullet">•</span>
+        <span class="item-text">设备信息：设备型号、操作系统版本、微信版本</span>
+      </div>
+      <div class="list-item">
+        <span class="bullet">•</span>
+        <span class="item-text">使用信息：推荐请求次数（匿名用户每日3次，登录用户每日10次）、心情选择偏好</span>
+      </div>
+      <div class="list-item">
+        <span class="bullet">•</span>
+        <span class="item-text">临时会话标识：用于24小时内的推荐记录存储</span>
+      </div>
+      <span class="hint">💡 匿名数据将在24小时后自动删除</span>
+
+      <h3 class="section-subtitle">1.2 授权登录后收集的信息</h3>
+      <p class="section-content">当您选择授权登录后，我们会收集：</p>
+      <div class="list-item">
+        <span class="bullet">•</span>
+        <span class="item-text">微信昵称：用于个性化称呼</span>
+      </div>
+      <div class="list-item">
+        <span class="bullet">•</span>
+        <span class="item-text">微信头像：用于个人中心展示</span>
+      </div>
+      <div class="list-item">
+        <span class="bullet">•</span>
+        <span class="item-text">OpenID：用于唯一标识您的账户</span>
+      </div>
+      <div class="list-item">
+        <span class="bullet">•</span>
+        <span class="item-text">饮品偏好设置：甜度、温度、咖啡因偏好</span>
+      </div>
+      <div class="list-item">
+        <span class="bullet">•</span>
+        <span class="item-text">保存的饮品笔记：您主动保存的推荐内容</span>
+      </div>
+      <span class="hint">💡 我们不会收集您的手机号、地理位置等敏感信息</span>
+      <span class="hint">💡 授权登录后，您24小时内的匿名推荐记录将自动迁移到您的账户</span>
+    </div>
+
+    <!-- 2. 信息使用 -->
+    <div class="section">
+      <h2 class="section-title">2. 我们如何使用信息</h2>
+      <p class="section-content">我们收集的信息仅用于以下目的：</p>
+
+      <div class="use-case">
+        <div class="use-case-title">📝 提供核心服务</div>
+        <div class="list-item">
+          <span class="bullet">•</span>
+          <span class="item-text">基于您的心情和偏好生成个性化饮品推荐</span>
+        </div>
+        <div class="list-item">
+          <span class="bullet">•</span>
+          <span class="item-text">保存和管理您的饮品笔记</span>
+        </div>
+        <div class="list-item">
+          <span class="bullet">•</span>
+          <span class="item-text">记录您的偏好设置以改善推荐质量</span>
+        </div>
+      </div>
+
+      <div class="use-case">
+        <div class="use-case-title">📊 改进产品体验</div>
+        <div class="list-item">
+          <span class="bullet">•</span>
+          <span class="item-text">分析匿名化的使用数据，优化推荐算法</span>
+        </div>
+        <div class="list-item">
+          <span class="bullet">•</span>
+          <span class="item-text">统计功能使用情况，改进产品设计</span>
+        </div>
+        <div class="list-item">
+          <span class="bullet">•</span>
+          <span class="item-text">识别和修复技术问题</span>
+        </div>
+      </div>
+
+      <div class="use-case">
+        <div class="use-case-title">🔒 保障账户安全</div>
+        <div class="list-item">
+          <span class="bullet">•</span>
+          <span class="item-text">验证用户身份，防止未经授权的访问</span>
+        </div>
+        <div class="list-item">
+          <span class="bullet">•</span>
+          <span class="item-text">检测和防范安全威胁</span>
+        </div>
+      </div>
+
+      <span class="important">❌ 我们承诺：不会将您的个人信息用于营销推广、不会出售或出租给第三方</span>
+    </div>
+
+    <!-- 3. 信息存储 -->
+    <div class="section">
+      <h2 class="section-title">3. 我们如何存储信息</h2>
+
+      <h3 class="section-subtitle">3.1 存储位置</h3>
+      <p class="section-content">您的个人信息存储在腾讯云服务器（中国境内），符合中国数据本地化要求。</p>
+
+      <h3 class="section-subtitle">3.2 存储期限</h3>
+      <div class="list-item">
+        <span class="bullet">•</span>
+        <span class="item-text">匿名数据：24小时后自动删除</span>
+      </div>
+      <div class="list-item">
+        <span class="bullet">•</span>
+        <span class="item-text">账户信息：账户存续期间保留，注销后立即删除</span>
+      </div>
+      <div class="list-item">
+        <span class="bullet">•</span>
+        <span class="item-text">饮品笔记：直至您主动删除或账户注销</span>
+      </div>
+      <div class="list-item">
+        <span class="bullet">•</span>
+        <span class="item-text">日志数据：保留30天用于安全审计</span>
+      </div>
+
+      <h3 class="section-subtitle">3.3 安全措施</h3>
+      <p class="section-content">我们采取以下安全措施保护您的信息：</p>
+      <div class="list-item">
+        <span class="bullet">•</span>
+        <span class="item-text">HTTPS加密传输</span>
+      </div>
+      <div class="list-item">
+        <span class="bullet">•</span>
+        <span class="item-text">数据库加密存储</span>
+      </div>
+      <div class="list-item">
+        <span class="bullet">•</span>
+        <span class="item-text">访问权限严格控制</span>
+      </div>
+      <div class="list-item">
+        <span class="bullet">•</span>
+        <span class="item-text">定期安全审计和漏洞扫描</span>
+      </div>
+    </div>
+
+    <!-- 4. 信息共享 -->
+    <div class="section">
+      <h2 class="section-title">4. 我们如何共享信息</h2>
+      <p class="section-content">我们承诺不会出售或出租您的个人信息。在以下有限情况下，我们可能共享信息：</p>
+
+      <div class="share-case">
+        <div class="share-title">🔧 第三方服务提供商</div>
+        <p class="share-desc">为提供服务，我们使用以下第三方服务：</p>
+        <div class="list-item">
+          <span class="bullet">•</span>
+          <span class="item-text">微信云开发：数据存储和云函数服务（腾讯）</span>
+        </div>
+        <div class="list-item">
+          <span class="bullet">•</span>
+          <span class="item-text">腾讯混元AI：生成饮品推荐（腾讯）</span>
+        </div>
+        <div class="list-item">
+          <span class="bullet">•</span>
+          <span class="item-text">内容安全服务：审核推荐内容安全性（腾讯）</span>
+        </div>
+        <p class="share-note">注：这些服务提供商仅在履行服务职责时访问必要信息，并受到严格的保密义务约束。</p>
+      </div>
+
+      <div class="share-case">
+        <div class="share-title">⚖️ 法律合规要求</div>
+        <p class="share-desc">在法律要求或合理必要的情况下，我们可能披露信息：</p>
+        <div class="list-item">
+          <span class="bullet">•</span>
+          <span class="item-text">遵守法律法规、法律程序或政府要求</span>
+        </div>
+        <div class="list-item">
+          <span class="bullet">•</span>
+          <span class="item-text">执行服务协议或保护用户、公众的合法权益</span>
+        </div>
+      </div>
+
+      <div class="share-case">
+        <div class="share-title">📊 匿名化数据</div>
+        <p class="share-desc">我们可能公开或分享经过匿名化处理的统计数据，这些数据无法识别您的个人身份。</p>
+      </div>
+    </div>
+
+    <!-- 5. 您的权利 -->
+    <div class="section">
+      <h2 class="section-title">5. 您的权利</h2>
+      <p class="section-content">根据相关法律法规，您享有以下权利：</p>
+
+      <div class="right-item">
+        <span class="right-icon">👁️</span>
+        <div class="right-content">
+          <span class="right-title">查看权</span>
+          <span class="right-desc">您可以在"我的"页面查看个人信息和偏好设置</span>
+        </div>
+      </div>
+
+      <div class="right-item">
+        <span class="right-icon">✏️</span>
+        <div class="right-content">
+          <span class="right-title">更正权</span>
+          <span class="right-desc">您可以随时修改个人偏好设置</span>
+        </div>
+      </div>
+
+      <div class="right-item">
+        <span class="right-icon">🗑️</span>
+        <div class="right-content">
+          <span class="right-title">删除权</span>
+          <span class="right-desc">您可以删除单个饮品笔记或清空全部笔记</span>
+        </div>
+      </div>
+
+      <div class="right-item">
+        <span class="right-icon">🚪</span>
+        <div class="right-content">
+          <span class="right-title">注销权</span>
+          <span class="right-desc">您可以通过邮箱联系我们（guobaxiaoxianrui@163.com）申请注销账户，我们将在15个工作日内删除您的所有数据</span>
+        </div>
+      </div>
+
+      <div class="right-item">
+        <span class="right-icon">🔕</span>
+        <div class="right-content">
+          <span class="right-title">撤回同意权</span>
+          <span class="right-desc">您可以随时撤回授权，返回匿名使用模式</span>
+        </div>
+      </div>
+
+      <span class="hint">💡 如需行使上述权利，请通过"我的-关于我们-意见反馈"联系我们</span>
+    </div>
+
+    <!-- 6. 未成年人保护 -->
+    <div class="section">
+      <h2 class="section-title">6. 未成年人保护</h2>
+      <p class="section-content">我们重视未成年人的个人信息保护：</p>
+      <div class="list-item">
+        <span class="bullet">•</span>
+        <span class="item-text">本服务面向18周岁以上用户</span>
+      </div>
+      <div class="list-item">
+        <span class="bullet">•</span>
+        <span class="item-text">我们不会主动收集未成年人的个人信息</span>
+      </div>
+      <div class="list-item">
+        <span class="bullet">•</span>
+        <span class="item-text">如发现误收集了未成年人信息，我们将立即删除</span>
+      </div>
+      <div class="list-item">
+        <span class="bullet">•</span>
+        <span class="item-text">监护人有权代表未成年人行使查看、更正、删除等权利</span>
+      </div>
+    </div>
+
+    <!-- 7. Cookie和类似技术 -->
+    <div class="section">
+      <h2 class="section-title">7. Cookie和类似技术</h2>
+      <p class="section-content">为提供更好的服务，我们使用以下技术：</p>
+      <div class="list-item">
+        <span class="bullet">•</span>
+        <span class="item-text">本地存储：存储您的偏好设置和会话标识</span>
+      </div>
+      <div class="list-item">
+        <span class="bullet">•</span>
+        <span class="item-text">缓存机制：提高页面加载速度</span>
+      </div>
+      <p class="section-content">这些技术不会收集您的个人身份信息，您可以通过清除小程序缓存来删除存储的数据。</p>
+    </div>
+
+    <!-- 8. 隐私政策的更新 -->
+    <div class="section">
+      <h2 class="section-title">8. 隐私政策的更新</h2>
+      <p class="section-content">我们可能适时修订本隐私政策。重大变更时，我们将通过以下方式通知您：</p>
+      <div class="list-item">
+        <span class="bullet">•</span>
+        <span class="item-text">小程序内弹窗提示</span>
+      </div>
+      <div class="list-item">
+        <span class="bullet">•</span>
+        <span class="item-text">在本页面发布更新公告</span>
+      </div>
+      <p class="section-content">继续使用服务视为您接受更新后的隐私政策。您可以随时在"我的-关于我们-隐私政策"查看最新版本。</p>
+    </div>
+
+    <!-- 9. 联系我们 -->
+    <div class="section">
+      <h2 class="section-title">9. 联系我们</h2>
+      <p class="section-content">如您对本隐私政策有任何疑问、意见或建议，或希望行使您的权利，可通过以下方式联系我们：</p>
+      <div class="contact-item">
+        <span class="contact-label">开发者：</span>
+        <span class="contact-value">郭锐</span>
+      </div>
+      <div class="contact-item">
+        <span class="contact-label">邮箱：</span>
+        <span class="contact-value">guobaxiaoxianrui@163.com</span>
+      </div>
+      <p class="section-content">我们将在收到您的请求后15个工作日内予以回复。</p>
+    </div>
+
+    <!-- 底部 -->
+    <div class="footer">
+      <p class="footer-text">本隐私政策自2025年11月6日起生效</p>
+      <p class="footer-text">您使用本服务即表示您已阅读、理解并同意本隐私政策的全部内容</p>
+    </div>
+  </div>
+</body>
+</html>
+
